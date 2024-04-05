@@ -1,4 +1,4 @@
-![Icono de la aplicación](assets/icono.png)
+![Icono de la aplicación](https://github.com/ttip-mascotas/documentacion/blob/fc2cd2abc4e75b7dc736fa85b9d9fb8b42de4618/assets/icono.png)
 
 # Pet History
 
