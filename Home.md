@@ -7,6 +7,7 @@ Aplicación móvil que permite al dueño de una mascota organizar información s
 ## Tablero de Historias de Usuario
 
 [Miro - Backlog](https://miro.com/app/board/uXjVKf2CnA0=/).
+
 [Demo - Presentación final](https://www.youtube.com/watch?v=kZWl0pAFH30).
 
 
